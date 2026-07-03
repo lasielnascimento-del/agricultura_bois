@@ -6,4 +6,4 @@ n2 = int(input('Digite um segundo valor:'))
 
 soma = n1 + n2
 
-print('Esse é o seu valor: {}' .format(soma))
+print(f'Esse é o seu valor: {soma}')
